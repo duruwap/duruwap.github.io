@@ -8,6 +8,7 @@ duruwap studio의 정적 사이트 전체를 이 저장소 하나에서 관리�
 index.html      첫 화면 — 앱 목록, 스토어 버튼, 문서 바로가기 (https://duruwap.github.io/)
 app-ads.txt     광고(AdMob) 판매자 인증 — https://duruwap.github.io/app-ads.txt
 .nojekyll       Jekyll 처리 끄기 (파일을 그대로 게시)
+duduck/         두둑 이용약관·개인정보 처리방침 (duduck.app 으로 연결할 폴더)
 support/        앱 고객 지원 · 개인정보 처리방침 — https://duruwap.github.io/support/
 app-support/    리다이렉트 전용. 예전 주소 /app-support/… 를 같은 경로의 /support/… 로 넘긴다
 ```
@@ -15,6 +16,16 @@ app-support/    리다이렉트 전용. 예전 주소 /app-support/… 를 같�
 `support/`는 예전 `duruwap/app-support` 저장소의 내용을 구조 그대로 옮긴 것입니다(절대 주소만 `/app-support/` → `/support/`로 바꿈). 페이지 구성·스토어 버튼·새 서비스 추가 방법은 그 저장소의 README와 같습니다.
 
 `app-support/`의 각 HTML은 쿼리(`?lang=en` 등)와 해시를 유지한 채 `/support/<같은 경로>`로 이동하는 작은 페이지입니다. 정적 파일(assets·fonts)은 두지 않습니다. 새 페이지는 `support/`에만 추가하면 되고, 여기에는 추가하지 않습니다.
+
+## 두둑 이용약관 · 개인정보 처리방침
+
+원문은 `duduck/legal/terms.md`, `duduck/legal/privacy.md` 두 파일뿐입니다. 화면(`duduck/terms/`, `duduck/privacy/`)은 열릴 때 이 MD 파일을 읽어 그대로 그리므로(`duduck/assets/legal.js`), **문구는 MD 파일만 고치면 됩니다.** 쿠키·분석 스크립트·외부 폰트는 넣지 않습니다(넣으면 처리방침에 웹 쿠키 항목을 써야 함).
+
+- 제목 끝의 `{#앵커}`가 조항 주소가 됩니다. `privacy.md`의 `{#delete-account}`는 Google Play 데이터 삭제 URL이라 바꾸면 안 됩니다.
+- 버전·시행일은 MD 맨 위 목록에 적습니다. 앱이 동의 기록에 버전을 저장하므로, 개정할 때 버전을 바꿉니다.
+- 이전 버전은 개정 시 `duduck/legal/versions/` 등에 두고 각 화면 하단 `#previous-versions-list`에 링크를 추가합니다.
+- 지금 주소: https://duruwap.github.io/duduck/terms/ · https://duruwap.github.io/duduck/privacy/
+  앱에 박힌 주소 `https://duduck.app/terms`·`/privacy`가 열리려면 duduck.app 도메인을 이 폴더로 연결해야 합니다(모든 링크가 상대 경로라 폴더를 그대로 도메인 루트로 옮겨도 됩니다).
 
 ## 스토어 주소 넣기
 
