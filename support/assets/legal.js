@@ -195,7 +195,7 @@
     .then(function (res) { if (!res.ok) throw new Error(res.status); return res.text(); })
     .then(function (md) { show(render(md)); })
     .catch(function () {
-      body.querySelector('.meta').innerHTML = '문서를 불러오지 못했어요. 네트워크 연결을 확인한 뒤 <a href="">다시 시도</a>해 주세요. ' +
+      body.querySelector('.meta').innerHTML = '문서를 불러오지 못했습니다. 네트워크 연결을 확인한 뒤 <a href="">다시 시도</a>해 주세요. ' +
         '<a href="' + esc(src) + '">원문 보기</a>';
     });
   window.addEventListener('hashchange', scrollToHash);

@@ -25,7 +25,7 @@ app-support/    리다이렉트 전용. 예전 주소 /app-support/… 를 같�
 - 제목 아래 목록(시행일·버전)이 문서 정보 줄이 됩니다. 앱이 동의 기록에 버전을 저장하므로 개정할 때 버전을 바꾸고, 앱 페이지(`support/duduck/index.html`)의 시행일도 함께 바꿉니다.
 - 이전 버전은 개정할 때 파일로 남기고 각 문서 하단 `#previous-versions-list`에 링크를 추가합니다.
 - 두 문서에는 쿠키·분석 스크립트·외부 폰트를 넣지 않습니다(넣으면 처리방침에 웹 쿠키 항목을 써야 함).
-- 첫 화면 아이콘 `support/assets/apps/duduck.svg`는 임시입니다. 실제 앱 아이콘이 나오면 `duduck.png`(256×256)로 바꾸고 `index.html`의 경로도 바꿉니다.
+- 첫 화면 아이콘은 `support/assets/apps/duduck.png`(256×256, 시안 C "쌓인 돈 묶음")입니다.
 - 앱에 박힌 주소 `https://duduck.app/terms`·`/privacy`가 열리려면 duduck.app 도메인을 연결해야 합니다(아직 연결 안 됨).
 
 ## 스토어 주소 넣기
